@@ -105,7 +105,28 @@
         </section>
         <section class="cv-group cv-wide">
           <h3>Technical experience</h3>
-          <p>Hands-on experience with large-model pretraining, incremental training, model merging, mixture-of-experts (MoE) architectures, and computer vision. Familiar with Slurm job scheduling and distributed training.</p>
+          <dl class="skills">
+            <div>
+              <dt>LLM pretraining and continued pretraining</dt>
+              <dd>I study LLM pretraining with looped Transformers. For domain-specific language models, I have explored data replay and parameter update strategies during continued pretraining.</dd>
+            </div>
+            <div>
+              <dt>Continual learning and optimizer design</dt>
+              <dd>I use fast and slow gradient momentum estimates to guide updates. Alignment scores and parameter masks help balance learning new tasks with retaining prior knowledge.</dd>
+            </div>
+            <div>
+              <dt>Model merging and mixture of experts (MoE)</dt>
+              <dd>I combine knowledge across tasks in a shared subspace, preserve task-specific differences in sparse experts, and use a router to select experts for each input.</dd>
+            </div>
+            <div>
+              <dt>Training infrastructure</dt>
+              <dd>I am familiar with distributed training workflows and how Slurm handles training job submission and scheduling on compute clusters.</dd>
+            </div>
+            <div>
+              <dt>Computer vision</dt>
+              <dd>I have worked on diffusion-based style transfer and few-shot classification, and used YOLOv7, Pix2Pix, and DeepSolo for detection, dehazing, and text recognition.</dd>
+            </div>
+          </dl>
         </section>
       </div>
     </section>
@@ -190,6 +211,6 @@
       </ol>
     </section>
   </main>
-  <footer class="wrap"><span>FreeStyleFreeLunch</span><a href="#top">Back to top</a></footer>
+  <footer class="wrap"><a href="#top">Back to top</a></footer>
 </body>
 </html>

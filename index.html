@@ -105,7 +105,28 @@
         </section>
         <section class="cv-group cv-wide">
           <h3>技术经验</h3>
-          <p>实践经验包括大模型预训练与增量训练、模型融合、混合专家（MoE）架构和计算机视觉。了解 Slurm 集群作业调度与分布式训练。</p>
+          <dl class="skills">
+            <div>
+              <dt>LLM 预训练与增量训练</dt>
+              <dd>研究基于 Looped Transformer 的大语言模型预训练。在行业大模型持续预训练中，探索数据回放和参数更新策略。</dd>
+            </div>
+            <div>
+              <dt>持续学习与优化器</dt>
+              <dd>使用快、慢两种梯度动量估计更新方向，通过对齐分数与参数掩码调节更新，兼顾新任务学习和旧知识保留。</dd>
+            </div>
+            <div>
+              <dt>模型融合与混合专家（MoE）</dt>
+              <dd>使用共享子空间融合多任务知识，以稀疏专家保留任务差异，并通过路由机制为输入选择相关专家。</dd>
+            </div>
+            <div>
+              <dt>训练基础设施</dt>
+              <dd>了解分布式训练的基本流程，以及使用 Slurm 在计算集群上提交和调度训练作业的方式。</dd>
+            </div>
+            <div>
+              <dt>计算机视觉</dt>
+              <dd>有扩散模型风格迁移与小样本分类研究经验，使用过 YOLOv7、Pix2Pix 和 DeepSolo 处理检测、去雾与文字识别任务。</dd>
+            </div>
+          </dl>
         </section>
       </div>
     </section>
@@ -190,6 +211,6 @@
       </ol>
     </section>
   </main>
-  <footer class="wrap"><span>FreeStyleFreeLunch</span><a href="#top">回到顶部</a></footer>
+  <footer class="wrap"><a href="#top">回到顶部</a></footer>
 </body>
 </html>
