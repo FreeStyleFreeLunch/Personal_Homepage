@@ -3,23 +3,55 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="FreeStyleFreeLunch 的个人主页与公开项目入口。">
+  <meta name="description" content="FreeStyleFreeLunch 的个人主页，收录公开项目、设计细节与源码。">
   <title>FreeStyleFreeLunch · 个人主页</title>
   <link rel="stylesheet" href="./style.css">
+  <script src="./theme.js" defer></script>
 </head>
-<body>
-  <header><a class="brand" href="./" aria-label="个人主页">F<span>/</span>L</a><nav aria-label="主导航"><a href="#projects">项目</a><a href="https://github.com/FreeStyleFreeLunch">GitHub</a></nav></header>
-  <main>
-    <section class="intro" aria-labelledby="name">
-      <div><p class="greeting">你好，我是</p><h1 id="name">FreeStyle<wbr>FreeLunch<span>.</span></h1>
-      <p>欢迎来到我的个人主页。你可以从这里浏览我的公开项目，也可以在 GitHub 上找到我。</p></div>
-      <img class="portrait" src="./portrait.jpg" alt="FreeStyleFreeLunch 的 3D 风格半身像，黑色卷发，戴细框眼镜。" fetchpriority="high">
+<body id="top">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="wrap topbar">
+    <a href="#top" class="signature" aria-label="FreeStyleFreeLunch 首页"><b aria-hidden="true">F/L</b> FreeStyleFreeLunch</a>
+    <nav aria-label="主导航">
+      <a href="#projects">项目</a>
+      <a href="https://github.com/FreeStyleFreeLunch">GitHub</a>
+      <button id="theme" hidden aria-label="浅色模式" aria-pressed="false" title="切换配色"><span aria-hidden="true"></span></button>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="name">
+      <div class="intro">
+        <p class="hello"><span aria-hidden="true"></span> 你好，我是</p>
+        <h1 id="name">FreeStyle<br>FreeLunch<span>.</span></h1>
+        <p class="bio">欢迎来到我的个人主页。<br>这里收录了我的公开项目，以及它们背后的代码。</p>
+        <a class="action" href="#projects">浏览我的项目</a>
+      </div>
+      <figure class="portrait">
+        <img src="./portrait.jpg" width="1122" height="1402" alt="FreeStyleFreeLunch 的 3D 风格肖像，黑色卷发、细框眼镜与黑色外套。" fetchpriority="high">
+        <figcaption>个人肖像 <span lang="en">3D Portrait</span></figcaption>
+      </figure>
     </section>
-    <section id="projects"><h2>项目</h2>
-      <a class="project" href="https://github.com/FreeStyleFreeLunch/Personal_Homepage"><strong>Personal Homepage</strong><span>这个主页的设计与源码</span></a>
-      <a class="all" href="https://github.com/FreeStyleFreeLunch?tab=repositories">浏览全部 GitHub 仓库</a>
+
+    <section id="projects" class="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title">精选项目<span>.</span></h2>
+        <a href="https://github.com/FreeStyleFreeLunch?tab=repositories">全部 GitHub 仓库</a>
+      </div>
+      <article class="project">
+        <div class="cover" aria-hidden="true"><div class="sheet"><i>F/L</i><span></span><span></span></div></div>
+        <div class="project-info">
+          <h3 lang="en">Personal Homepage</h3>
+          <p>用 HTML 和 CSS 搭建的中文个人主页，通过 GitHub Pages 发布。</p>
+          <details>
+            <summary>设计细节</summary>
+            <p>首屏的肖像根据个人照片生成。宽屏采用双栏构图，窄屏将肖像移到介绍下方；右上角可以切换深浅配色。</p>
+          </details>
+          <a class="source" href="https://github.com/FreeStyleFreeLunch/Personal_Homepage">查看项目源码</a>
+        </div>
+      </article>
     </section>
   </main>
-  <footer>FreeStyleFreeLunch</footer>
+  <footer class="wrap"><span>FreeStyleFreeLunch</span><a href="#top">回到顶部</a></footer>
 </body>
 </html>
