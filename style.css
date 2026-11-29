@@ -1,0 +1,31 @@
+:root { color-scheme: light; --ink: #192b36; --blue: #245bbb; --line: #bdcbd5; }
+* { box-sizing: border-box; }
+html { background: #f6f8fa; color: var(--ink); font: 100%/1.65 system-ui, "Microsoft YaHei", sans-serif; }
+body { max-width: 72rem; margin: auto; padding: 0 clamp(1.25rem, 5vw, 5rem); }
+header, nav { display: flex; align-items: center; }
+header { justify-content: space-between; padding: 1.3rem 0; border-bottom: 1px solid var(--line); }
+nav { gap: 1.6rem; }
+a { color: inherit; text-underline-offset: .25em; }
+header a, .project { text-decoration: none; }
+a:hover { color: var(--blue); text-decoration: underline; }
+a:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+.brand { font: bold 1.65rem Georgia, serif; }
+.brand span, h1 span { color: var(--blue); }
+.intro { display: grid; grid-template-columns: 3fr 2fr; gap: 3rem; align-items: center; padding: clamp(3rem, 8vw, 7rem) 0; }
+.greeting { color: var(--blue); margin: 0; }
+h1 { font: 500 clamp(3.1rem, 7.5vw, 6.5rem)/.97 Georgia, serif; letter-spacing: -.055em; margin: .7rem 0 1.5rem; }
+.intro p:last-child { max-width: 28em; line-height: 1.9; }
+.art { position: relative; aspect-ratio: 1.45; overflow: hidden; background: #e3ecf4; border-radius: 2px; }
+.art i { position: absolute; width: 85%; aspect-ratio: 1; border: clamp(1rem, 3vw, 2.7rem) solid #245bbb; border-radius: 50%; left: -24%; top: 14%; }
+.art i:nth-child(2) { left: 12%; top: -6%; border-color: #94b7e4; }
+.art i:nth-child(3) { left: 48%; top: -26%; border-color: #234574; }
+h2 { font-size: 1.4rem; margin: 0 0 1rem; }
+.project { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; padding: 1.4rem 0; border-block: 1px solid var(--line); }
+.project strong { font: 500 1.65rem Georgia, serif; }
+.all { display: inline-block; margin-top: 1.2rem; color: var(--blue); }
+footer { padding: 4rem 0 1.5rem; color: #556676; font-size: .875rem; }
+@media (max-width: 42rem) {
+  .intro { grid-template-columns: 1fr; gap: 1rem; }
+  .art { aspect-ratio: 3; }
+  .project { flex-direction: column; }
+}
