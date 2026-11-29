@@ -15,6 +15,7 @@
   <header class="wrap topbar">
     <a href="#top" class="signature" aria-label="Feihong He home"><b aria-hidden="true">F/L</b> Feihong He</a>
     <nav aria-label="Main navigation">
+      <a href="#background">CV</a>
       <a href="#publications">Publications</a>
       <a href="#projects">Projects</a>
       <a href="https://github.com/FreeStyleFreeLunch">GitHub</a>
@@ -28,7 +29,7 @@
       <div class="intro">
         <p class="hello"><span aria-hidden="true"></span> Hello, I’m</p>
         <h1 id="name" lang="en">Feihong He<span>.</span></h1>
-        <p class="bio">I study how to combine the capabilities of different models and how models can learn new tasks while retaining what they already know. I also work on diffusion models for image generation and on few-shot image classification.</p>
+        <p class="bio">I am a PhD student in Cyberspace Security at Sun Yat-sen University, advised by Li Shen. I study continual learning and model merging for large language models. I am interested in how models acquire new knowledge, retain earlier skills, and combine expertise across tasks.</p>
         <div class="research-links">
           <a class="action" href="#publications">Browse publications</a>
           <a href="https://scholar.google.com/citations?user=nL12fBcAAAAJ&amp;hl=en">Google Scholar</a>
@@ -37,6 +38,76 @@
       <figure class="portrait">
         <img src="./portrait.jpg" width="1122" height="1402" alt="Feihong He with curly dark hair, thin-framed glasses, and a black jacket." fetchpriority="high">
       </figure>
+    </section>
+
+    <section id="background" class="background" aria-labelledby="background-title">
+      <h2 id="background-title">Academic background<span>.</span></h2>
+      <div class="cv-grid">
+        <section class="cv-group">
+          <h3>Education</h3>
+          <ul>
+            <li>
+              <span class="cv-date">Sep 2024 – present</span>
+              <h4>Sun Yat-sen University</h4>
+              <p>PhD student in Cyberspace Security, advised by Li Shen.</p>
+            </li>
+            <li>
+              <span class="cv-date">Sep 2021 – Jun 2024</span>
+              <h4>Soochow University</h4>
+              <p>Master’s in Computer Technology, advised by Fanzhang Li.</p>
+            </li>
+            <li>
+              <span class="cv-date">Sep 2016 – Jul 2020</span>
+              <h4>Hebei University</h4>
+              <p>Bachelor’s in Software Engineering.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="cv-group">
+          <h3>Research experience</h3>
+          <ul>
+            <li>
+              <span class="cv-date">Nov 2025 – Feb 2026</span>
+              <h4>Huawei · Research project team member</h4>
+              <p>Worked on efficient continued pretraining for industry-specific language models. I explored parameter updates, expanding mixture-of-experts models, and data replay, alongside model merging and optimizers designed to reduce forgetting.</p>
+            </li>
+            <li>
+              <span class="cv-date">Aug 2023 – Feb 2024</span>
+              <h4>Institute of Software, Chinese Academy of Sciences · Algorithm intern</h4>
+              <p>Developed vessel detection and Chinese vessel-name recognition methods. I used YOLOv7 for detection and Pix2Pix for dehazing, built a dataset of Chinese vessel names, and fine-tuned DeepSolo for text recognition.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="cv-group cv-wide">
+          <h3>Research interests</h3>
+          <ul>
+            <li>
+              <span class="cv-date">Aug 2025 – present</span>
+              <h4>Continual learning for language models</h4>
+              <p>In my first-author work, “Dual-Momentum Aligned Masking Optimizer for Continual Learning,” I use fast and slow momentum estimates to compare current gradients with past update directions. Alignment scores and masks guide parameter updates to balance learning new tasks with retaining earlier knowledge.</p>
+            </li>
+            <li>
+              <span class="cv-date">Jun 2024 – present</span>
+              <h4>Model merging</h4>
+              <p>I study how to combine knowledge from multiple models to transfer skills across tasks and reduce the resources needed for multitask learning.</p>
+            </li>
+            <li>
+              <span class="cv-date">Apr 2023 – Jun 2024</span>
+              <h4>Diffusion models for style transfer</h4>
+              <p>I studied how to separate image content from style so that a text description can control the visual style of a generated image.</p>
+            </li>
+            <li>
+              <span class="cv-date">Sep 2021 – Apr 2023</span>
+              <h4>Few-shot learning</h4>
+              <p>I studied metric-learning methods that recognize new classes from only a few labeled examples.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="cv-group cv-wide">
+          <h3>Technical experience</h3>
+          <p>Hands-on experience with large-model pretraining, incremental training, model merging, mixture-of-experts (MoE) architectures, and computer vision. Familiar with Slurm job scheduling and distributed training.</p>
+        </section>
+      </div>
     </section>
 
     <section id="publications" class="publications" aria-labelledby="publications-title">
@@ -51,6 +122,7 @@
           <article>
             <h3 lang="en"><a href="https://openreview.net/forum?id=SmZteLWKCK">S²MoE: Shared-Subspace Mixture of Sparse Experts for Model Merging</a></h3>
             <p class="authors" lang="en"><strong>Feihong He</strong>, Anke Tang, Enneng Yang, Hao Jiang, Guojie Zhu, Gang Li, Xiaochun Cao, Li Shen</p>
+            <p>A shared subspace captures knowledge across tasks, while sparse experts retain task-specific residuals. A training-free router selects relevant experts for each input.</p>
           </article>
         </li>
         <li>
@@ -58,6 +130,7 @@
           <article>
             <h3 lang="en"><a href="https://doi.org/10.1016/j.patcog.2026.113093">FreeStyle: Free lunch for text-guided style transfer using diffusion models</a></h3>
             <p class="authors" lang="en"><strong>Feihong He</strong>, Gang Li, Fuhui Sun, Mengyuan Zhang, Lingyu Si, Xiaoyan Wang, Li Shen</p>
+            <p>Separate encoder streams extract image content and text-defined style. The decoder controls the balance between style strength and content preservation, without training on each new style or requiring a reference image.</p>
             <div class="research-links"><a href="https://arxiv.org/abs/2401.15636">Preprint</a> <a href="https://freestylefreelunch.github.io/">Examples</a> <a href="https://github.com/FreeStyleFreeLunch/FreeStyle">Code</a></div>
           </article>
         </li>

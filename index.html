@@ -15,6 +15,7 @@
   <header class="wrap topbar">
     <a href="#top" class="signature" aria-label="Feihong He 首页"><b aria-hidden="true">F/L</b> Feihong He</a>
     <nav aria-label="主导航">
+      <a href="#background">履历</a>
       <a href="#publications">论文</a>
       <a href="#projects">项目</a>
       <a href="https://github.com/FreeStyleFreeLunch">GitHub</a>
@@ -27,8 +28,8 @@
     <section class="hero" aria-labelledby="name">
       <div class="intro">
         <p class="hello"><span aria-hidden="true"></span> 你好，我是</p>
-        <h1 id="name" lang="en">Feihong He<span>.</span></h1>
-        <p class="bio">我的研究涉及模型融合与持续学习，关注如何组合已有模型的能力，以及模型学习新任务时如何保留已有知识。我也研究基于扩散模型的图像生成和小样本图像分类。</p>
+        <h1 id="name">何飞宏<span>.</span></h1>
+        <p class="bio">我是中山大学网络空间安全专业博士生，导师为沈力教授。我研究大语言模型的持续学习与模型融合，关注模型如何吸收新知识、保留已有能力，以及如何把多个模型的专长组合起来。</p>
         <div class="research-links">
           <a class="action" href="#publications">浏览研究论文</a>
           <a href="https://scholar.google.com/citations?user=nL12fBcAAAAJ&amp;hl=zh-CN">Google Scholar</a>
@@ -37,6 +38,76 @@
       <figure class="portrait">
         <img src="./portrait.jpg" width="1122" height="1402" alt="FreeStyleFreeLunch 的 3D 风格肖像，黑色卷发、细框眼镜与黑色外套。" fetchpriority="high">
       </figure>
+    </section>
+
+    <section id="background" class="background" aria-labelledby="background-title">
+      <h2 id="background-title">学术履历<span>.</span></h2>
+      <div class="cv-grid">
+        <section class="cv-group">
+          <h3>教育背景</h3>
+          <ul>
+            <li>
+              <span class="cv-date">2024.09 – 至今</span>
+              <h4>中山大学</h4>
+              <p>网络空间安全 · 博士在读，导师：沈力</p>
+            </li>
+            <li>
+              <span class="cv-date">2021.09 – 2024.06</span>
+              <h4>苏州大学</h4>
+              <p>计算机技术 · 硕士，导师：李凡长</p>
+            </li>
+            <li>
+              <span class="cv-date">2016.09 – 2020.07</span>
+              <h4>河北大学</h4>
+              <p>软件工程 · 本科</p>
+            </li>
+          </ul>
+        </section>
+        <section class="cv-group">
+          <h3>科研实践</h3>
+          <ul>
+            <li>
+              <span class="cv-date">2025.11 – 2026.02</span>
+              <h4>华为 · 项目成员</h4>
+              <p>参与行业大模型高效增训研究，探索参数更新、混合专家架构扩展和数据回放，并结合模型融合与抗遗忘优化器，提高持续预训练时的稳定性。</p>
+            </li>
+            <li>
+              <span class="cv-date">2023.08 – 2024.02</span>
+              <h4>中国科学院软件研究所 · 算法实习生</h4>
+              <p>负责船只检测与中文船名识别。使用 YOLOv7 检测船只、用 Pix2Pix 对图像去雾，并构建中文船名数据集，微调 DeepSolo 进行文字识别。</p>
+            </li>
+          </ul>
+        </section>
+        <section class="cv-group cv-wide">
+          <h3>研究方向</h3>
+          <ul>
+            <li>
+              <span class="cv-date">2025.08 – 至今</span>
+              <h4>大语言模型持续学习</h4>
+              <p>第一作者研究《Dual-Momentum Aligned Masking Optimizer for Continual Learning》使用快、慢两种动量衡量当前梯度与历史更新方向的一致性，再用对齐分数和掩码调节参数更新，以兼顾新任务学习与旧知识保留。</p>
+            </li>
+            <li>
+              <span class="cv-date">2024.06 – 至今</span>
+              <h4>模型融合</h4>
+              <p>研究如何组合多个模型的知识，实现跨任务迁移并减少多任务系统的资源开销。</p>
+            </li>
+            <li>
+              <span class="cv-date">2023.04 – 2024.06</span>
+              <h4>扩散模型与风格迁移</h4>
+              <p>研究如何分离图像内容与风格，让文本描述控制生成图像的风格。</p>
+            </li>
+            <li>
+              <span class="cv-date">2021.09 – 2023.04</span>
+              <h4>小样本学习</h4>
+              <p>研究基于度量学习的分类方法，让模型仅凭少量标注样本就能识别新类别。</p>
+            </li>
+          </ul>
+        </section>
+        <section class="cv-group cv-wide">
+          <h3>技术经验</h3>
+          <p>实践经验包括大模型预训练与增量训练、模型融合、混合专家（MoE）架构和计算机视觉。了解 Slurm 集群作业调度与分布式训练。</p>
+        </section>
+      </div>
     </section>
 
     <section id="publications" class="publications" aria-labelledby="publications-title">
@@ -51,6 +122,7 @@
           <article>
             <h3 lang="en"><a href="https://openreview.net/forum?id=SmZteLWKCK">S²MoE: Shared-Subspace Mixture of Sparse Experts for Model Merging</a></h3>
             <p class="authors" lang="en"><strong>Feihong He</strong>, Anke Tang, Enneng Yang, Hao Jiang, Guojie Zhu, Gang Li, Xiaochun Cao, Li Shen</p>
+            <p>通过共享子空间聚合多任务知识，并用稀疏专家保留各任务的残差信息。路由器根据输入激活相关专家，无需额外训练。</p>
           </article>
         </li>
         <li>
@@ -58,6 +130,7 @@
           <article>
             <h3 lang="en"><a href="https://doi.org/10.1016/j.patcog.2026.113093">FreeStyle: Free lunch for text-guided style transfer using diffusion models</a></h3>
             <p class="authors" lang="en"><strong>Feihong He</strong>, Gang Li, Fuhui Sun, Mengyuan Zhang, Lingyu Si, Xiaoyan Wang, Li Shen</p>
+            <p>双流编码器分别提取图像内容和文本风格，解码时调节风格强度与内容保留程度，无需为每种风格重新训练或提供参考图。</p>
             <div class="research-links"><a href="https://arxiv.org/abs/2401.15636">预印本</a> <a href="https://freestylefreelunch.github.io/">效果示例</a> <a href="https://github.com/FreeStyleFreeLunch/FreeStyle">代码</a></div>
           </article>
         </li>

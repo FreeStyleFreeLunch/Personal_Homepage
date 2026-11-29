@@ -27,7 +27,7 @@ a:hover, summary:hover { color: var(--accent); }
 .skip:focus { top: .5rem; }
 .topbar, nav, .signature, .section-head, footer { display: flex; align-items: center; }
 .topbar, .section-head, footer { justify-content: space-between; gap: 1rem; }
-.topbar { padding-block: 1.25rem; border-bottom: 1px solid var(--line); }
+.topbar { flex-wrap: wrap; padding-block: 1.25rem; border-bottom: 1px solid var(--line); }
 .signature { gap: .7rem; font-weight: 650; letter-spacing: -.04em; }
 .signature b { background: var(--fg); color: var(--bg); padding: .15rem .5rem; border-radius: .35rem; font: italic bold 1.2rem Georgia, serif; }
 nav { gap: clamp(.95rem, 3vw, 2.2rem); }
@@ -50,6 +50,16 @@ h1 span, h2 span { color: var(--accent); }
 .portrait { margin: 0; }
 .portrait img { display: block; width: 100%; height: auto; border-radius: 6rem .75rem .75rem .75rem; }
 .projects { border-block: 1px solid var(--line); padding: clamp(2.5rem, 5vw, 5rem) 0; }
+.background { border-top: 1px solid var(--line); padding: clamp(2.5rem, 5vw, 5rem) 0; }
+.cv-grid { margin-top: 2rem; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem clamp(2rem, 5vw, 5rem); }
+.cv-group { border-top: 1px solid var(--line); padding-top: 1.25rem; }
+.cv-group h3 { font-size: 1.5rem; letter-spacing: -.02em; }
+.cv-group ul { padding: 0; margin: 1rem 0 0; list-style: none; display: grid; gap: 1.25rem; }
+.cv-date { color: var(--accent); font-size: .9rem; }
+.cv-group h4 { margin: .2rem 0; font-size: 1.05rem; }
+.cv-group p { color: var(--muted); margin: .5rem 0 0; line-height: 1.75; }
+.cv-wide { grid-column: 1 / -1; }
+.cv-wide ul { grid-template-columns: 1fr 1fr; column-gap: clamp(2rem, 5vw, 5rem); }
 .publications { border-top: 1px solid var(--line); padding: clamp(2.5rem, 5vw, 5rem) 0 1.5rem; }
 .paper-list { list-style: none; padding: 0; margin: 0; }
 .paper-list li { display: grid; grid-template-columns: minmax(9rem, 1fr) minmax(0, 3fr); gap: 2rem; padding: 2rem 0; border-top: 1px solid var(--line); }
@@ -88,6 +98,7 @@ footer { color: var(--muted); padding-block: 2rem; }
   nav { row-gap: .5rem; }
   .wrap { width: calc(100% - 2.5rem); }
   .hero, .project { grid-template-columns: 1fr; }
+  .cv-grid, .cv-wide ul { grid-template-columns: 1fr; }
   .paper-list li { grid-template-columns: 1fr; gap: .65rem; }
   .paper-venue { display: flex; flex-wrap: wrap; gap: .25rem .8rem; align-items: baseline; }
   h1 { font-size: clamp(3.6rem, 13vw, 5.8rem); }
