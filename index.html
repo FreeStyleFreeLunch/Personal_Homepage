@@ -3,16 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="FreeStyleFreeLunch 的个人主页，收录公开项目、设计细节与源码。">
-  <title>FreeStyleFreeLunch · 个人主页</title>
+  <meta name="description" content="Feihong He 的个人学术主页，收录模型融合、持续学习、扩散模型与小样本学习方向的论文与代码。">
+  <title>Feihong He · 个人学术主页</title>
   <link rel="stylesheet" href="./style.css">
   <script src="./theme.js" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">跳到正文</a>
   <header class="wrap topbar">
-    <a href="#top" class="signature" aria-label="FreeStyleFreeLunch 首页"><b aria-hidden="true">F/L</b> FreeStyleFreeLunch</a>
+    <a href="#top" class="signature" aria-label="Feihong He 首页"><b aria-hidden="true">F/L</b> Feihong He</a>
     <nav aria-label="主导航">
+      <a href="#publications">论文</a>
       <a href="#projects">项目</a>
       <a href="https://github.com/FreeStyleFreeLunch">GitHub</a>
       <button id="theme" hidden aria-label="浅色模式" aria-pressed="false" title="切换配色"><span aria-hidden="true"></span></button>
@@ -23,9 +24,12 @@
     <section class="hero" aria-labelledby="name">
       <div class="intro">
         <p class="hello"><span aria-hidden="true"></span> 你好，我是</p>
-        <h1 id="name">FreeStyle<br>FreeLunch<span>.</span></h1>
-        <p class="bio">欢迎来到我的个人主页。<br>这里收录了我的公开项目，以及它们背后的代码。</p>
-        <a class="action" href="#projects">浏览我的项目</a>
+        <h1 id="name" lang="en">Feihong He<span>.</span></h1>
+        <p class="bio">我的研究涉及模型融合与持续学习，关注如何组合已有模型的能力，以及模型学习新任务时如何保留已有知识。我也研究基于扩散模型的图像生成和小样本图像分类。</p>
+        <div class="research-links">
+          <a class="action" href="#publications">浏览研究论文</a>
+          <a href="https://scholar.google.com/citations?user=nL12fBcAAAAJ&amp;hl=zh-CN">Google Scholar</a>
+        </div>
       </div>
       <figure class="portrait">
         <img src="./portrait.jpg" width="1122" height="1402" alt="FreeStyleFreeLunch 的 3D 风格肖像，黑色卷发、细框眼镜与黑色外套。" fetchpriority="high">
@@ -33,6 +37,83 @@
       </figure>
     </section>
 
+    <section id="publications" class="publications" aria-labelledby="publications-title">
+      <div class="section-head">
+        <h2 id="publications-title">研究论文<span>.</span></h2>
+        <a href="https://scholar.google.com/citations?user=nL12fBcAAAAJ&amp;hl=zh-CN">在 Scholar 查看最新引用</a>
+      </div>
+      <p class="citation-note">引用次数摘自 2026 年 11 月 29 日提供的 Google Scholar 记录。</p>
+      <ol class="paper-list">
+        <li>
+          <div class="paper-venue"><time datetime="2026">2026</time><span lang="en">NeurIPS</span></div>
+          <article>
+            <h3 lang="en"><a href="https://openreview.net/forum?id=SmZteLWKCK">S²MoE: Shared-Subspace Mixture of Sparse Experts for Model Merging</a></h3>
+            <p class="authors" lang="en"><strong>Feihong He</strong>, Anke Tang, Enneng Yang, Hao Jiang, Guojie Zhu, Gang Li, Xiaochun Cao, Li Shen</p>
+          </article>
+        </li>
+        <li>
+          <div class="paper-venue"><time datetime="2026">2026</time><span lang="en">Pattern Recognition</span><small>引用 54 次</small></div>
+          <article>
+            <h3 lang="en"><a href="https://doi.org/10.1016/j.patcog.2026.113093">FreeStyle: Free lunch for text-guided style transfer using diffusion models</a></h3>
+            <p class="authors" lang="en"><strong>Feihong He</strong>, Gang Li, Fuhui Sun, Mengyuan Zhang, Lingyu Si, Xiaoyan Wang, Li Shen</p>
+            <div class="research-links"><a href="https://arxiv.org/abs/2401.15636">预印本</a> <a href="https://freestylefreelunch.github.io/">效果示例</a> <a href="https://github.com/FreeStyleFreeLunch/FreeStyle">代码</a></div>
+          </article>
+        </li>
+        <li>
+          <div class="paper-venue"><time datetime="2026">2026</time><span lang="en">ICML</span><small>引用 1 次</small></div>
+          <article>
+            <h3 lang="en"><a href="https://proceedings.mlr.press/v306/zheng26ac.html">Plasticity Activation via Polar Operator: A Plug-in Method for Balancing Stability and Plasticity</a></h3>
+            <p class="authors" lang="en">Guodong Zheng, Enneng Yang, Xiaoyan Wang, Yihan Chen, <strong>Feihong He</strong>, Quan Zheng, Peng Wang, Li Shen</p>
+            <div class="research-links"><a href="https://github.com/Zhenggd943/PAPO">代码</a></div>
+          </article>
+        </li>
+        <li>
+          <div class="paper-venue"><time datetime="2026">2026</time><span lang="en">ICML</span></div>
+          <article>
+            <h3 lang="en"><a href="https://proceedings.mlr.press/v306/yu26bi.html">Efficient Bilevel Optimization for CKA-Guided MoE Upcycling</a></h3>
+            <p class="authors" lang="en">Zhiyuan Yu, Enneng Yang, Hao Jiang, Guojie Zhu, <strong>Feihong He</strong>, Peng Wang, Li Shen</p>
+            <div class="research-links"><a href="https://github.com/fabfish/bilevel-moe-upcycle">代码</a></div>
+          </article>
+        </li>
+        <li>
+          <div class="paper-venue"><time datetime="2025">2025</time><span lang="en">Neurocomputing</span><small>引用 34 次</small></div>
+          <article>
+            <h3 lang="en"><a href="https://doi.org/10.1016/j.neucom.2025.130326">PrototypeFormer: Learning to explore prototype relationships for few-shot image classification</a></h3>
+            <p class="authors" lang="en">Meijuan Su, <strong>Feihong He</strong>, Gang Li, Fanzhang Li</p>
+          </article>
+        </li>
+        <li>
+          <div class="paper-venue"><time datetime="2025">2025</time><span lang="en">Applied Intelligence</span><small>引用 16 次</small></div>
+          <article>
+            <h3 lang="en"><a href="https://doi.org/10.1007/s10489-024-06215-1">FineDiffusion: scaling up diffusion models for fine-grained image generation with 10,000 classes</a></h3>
+            <p class="authors" lang="en">Ziying Pan, Kun Wang, Gang Li, <strong>Feihong He</strong>, Yongxuan Lai</p>
+            <div class="research-links"><a href="https://finediffusion.github.io/">效果示例</a> <a href="https://github.com/FineDiffusion/FineDiffusion">代码</a></div>
+          </article>
+        </li>
+        <li>
+          <div class="paper-venue"><time datetime="2025">2025</time><span lang="en">Applied Intelligence</span><small>引用 5 次</small></div>
+          <article>
+            <h3 lang="en"><a href="https://doi.org/10.1007/s10489-025-06234-6">Contrastive prototype loss based discriminative feature network for few-shot learning</a></h3>
+            <p class="authors" lang="en">Leilei Yan, <strong>Feihong He</strong>, Xiaohan Zheng, Li Zhang, Yiqi Zhang, Jiangzhen He, Weidong Du, Yansong Wang, Fanzhang Li</p>
+          </article>
+        </li>
+        <li>
+          <div class="paper-venue"><time datetime="2024">2024</time><span lang="en">IEEE ICASSP</span><small>引用 14 次</small></div>
+          <article>
+            <h3 lang="en"><a href="https://arxiv.org/abs/2309.08251">CartoonDiff: Training-free Cartoon Image Generation with Diffusion Transformer Models</a></h3>
+            <p class="authors" lang="en"><strong>Feihong He</strong>, Gang Li, Lingyu Si, Leilei Yan, Shimeng Hou, Hongwei Dong, Fanzhang Li</p>
+            <div class="research-links"><a href="https://cartoondiff.github.io/">效果示例</a></div>
+          </article>
+        </li>
+        <li>
+          <div class="paper-venue"><time datetime="2023">2023</time><span lang="en">ICANN</span></div>
+          <article>
+            <h3 lang="en"><a href="https://doi.org/10.1007/978-3-031-44207-0_9">Boosting Few-Shot Classification with Lie Group Contrastive Learning</a></h3>
+            <p class="authors" lang="en"><strong>Feihong He</strong>, Fanzhang Li</p>
+          </article>
+        </li>
+      </ol>
+    </section>
     <section id="projects" class="projects" aria-labelledby="projects-title">
       <div class="section-head">
         <h2 id="projects-title">精选项目<span>.</span></h2>
