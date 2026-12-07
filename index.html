@@ -7,9 +7,12 @@
   <title>Feihong He · 个人学术主页</title>
   <link rel="alternate" hreflang="en" href="./en.html">
   <link rel="alternate" hreflang="zh-CN" href="./index.html">
-  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./style.css?v=2">
+  <style>
+    #paper-list:not(:target):not(.ready) > li:nth-child(n+6) { display: none; }
+  </style>
   <script src="./theme.js" defer></script>
-  <script src="./publications.js" defer></script>
+  <script src="./publications.js?v=2" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">跳到正文</a>
@@ -218,7 +221,7 @@
           </article>
         </li>
       </ol>
-      <button type="button" class="more-papers" aria-controls="paper-list" hidden>查看更多</button>
+      <a class="more-papers" href="#paper-list">查看更多</a>
     </section>
   </main>
   <footer id="contact" class="wrap">
